@@ -1,0 +1,165 @@
+/* Reset some default spacing */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #2566bb;
+    color: #2c2c2c;
+}
+
+/* Header */
+.header {
+    background-color: #1e2a38;
+    color: rgb(24, 137, 171);
+    text-align: center;
+    padding: 40px 20px;
+    letter-spacing: 1px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #1867c7;
+}
+
+/* Navigation Bar */
+.nav {
+    background-color: #2f3e52;
+    text-align: center;
+    padding: 12px;
+}
+
+.nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #60a5fa;
+}
+
+/* Main Content Layout */
+.content {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+/* Section Cards */
+.box {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.box:hover {
+    transform: translateY(-3px);
+}
+
+/* Section Titles */
+h2 {
+    border-left: 6px solid #60a5fa;
+    padding-left: 10px;
+    color: #1e2a38;
+}
+
+/* Lists */
+ol {
+    padding-left: 20px;
+}
+
+ul {
+    list-style-type: disc;
+    margin-top: 5px;
+}
+
+/* Job Titles */
+.box p b {
+    color: #09090a;
+}
+
+/* Image Styling */
+img {
+    width: 220px;
+    margin-top: 15px;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Video Styling */
+iframe {
+    margin-top: 15px;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e2a38;
+    color: white;
+    margin-top: 30px;
+}
+.profile-img img {
+    width: 150px;            
+    height: 150px;          
+    border-radius: 50%;      
+    border: 4px solid #60a5fa; 
+    object-fit: cover; 
+    text-align: center;      
+}
+/* About Me layout */
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Text side */
+.about-text {
+    flex: 2;
+}
+
+/* Image side */
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+/* Container holds both text and image */
+.about-container {
+    display: flex;              
+    align-items: center;       
+    justify-content: space-between;
+    gap: 20px;                  
+}
+
+/* Left side (text) */
+.about-text {
+    flex: 2;                    
+}
+
+/* Right side (image) */
+.about-image {
+    flex: 1;                   
+    text-align: right;         
+}
+
+/* Image styling */
+.about-image img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
